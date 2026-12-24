@@ -1,0 +1,17 @@
+# Core deep learning & diffusion
+torch>=2.0.0
+diffusers>=0.21.0
+open_clip_torch>=2.20.0
+
+# Scientific & vision utilities
+numpy>=1.24.0
+scikit-learn>=1.3.0
+scikit-image>=0.21.0
+opencv-python>=4.8.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+Pillow>=10.0.0
+
+# Experiment tracking & progress
+tqdm>=4.65.0
+wandb>=0.15.0
