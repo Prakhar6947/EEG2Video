@@ -14,3 +14,15 @@ wandb/
 /configs
 
 *.bin
+# Env files, virtualenvs & IDE artifacts
+.env.*
+!.env.example
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+Thumbs.db
+*.ckpt
+*.safetensors
+*.log
